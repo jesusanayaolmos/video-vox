@@ -1,4 +1,4 @@
-# video-vox
+﻿# video-vox
 
 Pipeline en Python para producir videos de YouTube de forma semiautomática para varios canales, cada uno con su propia identidad visual.
 
@@ -42,7 +42,7 @@ video-vox/
 ├── transcribir.py
 ├── generar_voz.py
 ├── generar_imagenes.py
-├── armar_video.py
+├── armar_video_pro.py
 ├── .env.example
 └── requirements.txt
 ```
@@ -65,7 +65,7 @@ Todos los comandos reciben el canal como primer argumento:
 python transcribir.py <canal> mi_audio.mp3
 python generar_voz.py <canal> mi_guion.txt
 python generar_imagenes.py <canal> prompts_imagen.txt
-python armar_video.py <canal>
+python armar_video_pro.py <canal>
 ```
 
 ### Flujo desde un guion
@@ -74,7 +74,7 @@ python armar_video.py <canal>
 2. `python generar_voz.py <canal> guion.txt` genera el audio y los timestamps.
 3. Redactar los prompts de imagen a partir de los timestamps.
 4. `python generar_imagenes.py <canal> prompts.txt`
-5. `python armar_video.py <canal>`
+5. `python armar_video_pro.py <canal>`
 
 ### Flujo desde un audio grabado
 
@@ -82,7 +82,7 @@ python armar_video.py <canal>
 2. `python transcribir.py <canal> audio.mp3` genera los timestamps.
 3. Redactar los prompts de imagen a partir de los timestamps.
 4. `python generar_imagenes.py <canal> prompts.txt`
-5. `python armar_video.py <canal>`
+5. `python armar_video_pro.py <canal>`
 
 ## Configuración de cada canal (`brand.json`)
 
