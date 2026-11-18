@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+canales/
+*.mp4
+*.mp3
+*.wav
+_test_delete_me.txt
+python
+test_connection.py
